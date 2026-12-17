@@ -1,0 +1,16 @@
+group,quantity,value
+phugoid,root_re,-0.0032894845423848866
+phugoid,root_im,0.06723111673674534
+phugoid,damping_ratio,0.04886954622751389
+phugoid,natural_freq_rad_s,0.0673115425928159
+phugoid,period_s,93.45650663192829
+phugoid,match_error_percent,0.014732209938790451
+short_period,root_re,-0.3719445154576151
+short_period,root_im,0.8875395529315211
+short_period,damping_ratio,0.3865061810173553
+short_period,natural_freq_rad_s,0.9623248830810125
+short_period,period_s,7.079329914285376
+short_period,match_error_percent,0.011969738535918175
+moe,pitchStiffnessCmAlpha,-1.023
+moe,staticMarginKn,0.20792682926829267
+moe,eigenvalueMatchError_percent,0.014732209938790451
